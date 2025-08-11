@@ -1,0 +1,6 @@
+# Ignore checkpoint files
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Ignore Mac files
+.DS_store
